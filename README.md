@@ -1,7 +1,5 @@
 # Siam Native Recovery
-
-Windows desktop application for attempting recovery and repair of damaged or STOP/Djvu-encrypted photos, documents, archives, and videos.
-
+Windows desktop application for attempting Recover STOP/Djvu-encrypted Photos, Videos, Documents, Archives, and More Without an Original Reference File.
 **Created by Mohamed Siam**  
 Contact: MohamedSiam2@gmail.com  
 [Facebook](https://www.facebook.com/mohamed.siam.3551)
