@@ -1,0 +1,8 @@
+bin/
+obj/
+installer-output/
+publish/
+*.pdb
+*.log
+*.tmp
+.vs/
