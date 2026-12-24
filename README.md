@@ -1,5 +1,5 @@
 # Siam Native Recovery
-Windows desktop application for attempting Recover STOP/Djvu-encrypted Photos, Videos, Documents, Archives, and More Without an Original Reference File.
+Windows desktop application for attempting Recover STOP/Djvu-encrypted Photos,RAW photos,Edited Photos, Videos, Documents, Archives, and More Without an Original Reference File.
 **Created by Mohamed Siam**  
 Contact: MohamedSiam2@gmail.com  
 [Facebook](https://www.facebook.com/mohamed.siam.3551)
