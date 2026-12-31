@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohamedsiam2-ai.github.io/STOP-DJVU-Repair-Files/sitemap.xml
