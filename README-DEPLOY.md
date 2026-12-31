@@ -30,3 +30,6 @@ Visual in this file was generated with Microsoft Copilot.
 
 ## Positioning
 The primary use case is partial reconstruction of photos and videos damaged by STOP/Djvu ransomware. The site explicitly does not claim decryption or guaranteed results. The hero image is conceptual artwork, not a real before/after recovery test.
+
+## SEO v3 update instructions
+This package adds two focused educational guides and updates the homepage/navigation and sitemap. In the existing `website` branch, upload all files in this package, replacing matching website files. Do not delete your existing Google Search Console verification HTML file. Keep the `.nojekyll` file. This update does not include a YouTube embed because the video URL was not provided; add it when available. After deployment, inspect the two new URLs in Google Search Console. Avoid requesting indexing repeatedly.
