@@ -1,28 +1,27 @@
-Siam Native Recovery - Website SEO Update Pack
-==============================================
+Siam Native Recovery — Website SEO & Full Extensions Update
+============================================================
 
-Branch to upload to: website (NOT main)
-Repository: https://github.com/mohamedsiam2-ai/STOP-DJVU-Repair-Files/tree/website
+Included files (upload to the `website` branch root on GitHub):
+- index.html                        (updated Online ID section with link to all 778 extensions)
+- stop-djvu-online-id-recovery.html (FULL searchable static list of all 778 STOP/Djvu extensions:
+                                     627 post-Aug 2019 + 151 pre-Aug 2019 legacy)
+- faq.html                          (updated link to full 778 extensions list)
+- stop-djvu-photo-recovery.html     (updated link to full 778 extensions list)
+- how-it-works.html                 (unchanged from previous update, included for completeness)
+- sitemap.xml                       (validated XML with all 6 site URLs)
 
-Included ready-to-upload files (drag and drop all 6):
-1. index.html                        (updated with Online ID section, formats, extensions & FAQ schema)
-2. faq.html                          (updated with Online ID, Emsisoft-first, extensions & audio FAQs)
-3. stop-djvu-photo-recovery.html     (updated with .jpg.xxxx/.cr2.xxxx, Online ID & sample suffixes)
-4. how-it-works.html                 (updated with Online ID, 3GP AMR-NB / MP4 AAC-LC audio & FFmpeg note)
-5. stop-djvu-online-id-recovery.html (NEW page matching your exact assets/styles.css layout)
-6. sitemap.xml                       (complete updated sitemap including all 6 pages)
+Do NOT upload README-UPLOAD.txt to your live website branch.
 
 How to publish:
-1. Open your GitHub repo and switch the branch selector to: website
-2. Click Add file -> Upload files
-3. Drag and drop the 6 files above (keep README-UPLOAD.txt on your PC if you prefer)
-4. Commit changes to the website branch. Wait ~1-2 minutes for GitHub Pages to redeploy.
-5. In Google Search Console:
-   - Go to Sitemaps and re-submit: sitemap.xml
-   - Use URL Inspection to request indexing for:
-     https://mohamedsiam2-ai.github.io/STOP-DJVU-Repair-Files/
-     https://mohamedsiam2-ai.github.io/STOP-DJVU-Repair-Files/stop-djvu-online-id-recovery.html
+1. Open https://github.com/mohamedsiam2-ai/STOP-DJVU-Repair-Files
+2. Switch the branch selector from `main` to `website`.
+3. Upload the 6 website files above (overwrite existing files) and commit.
+4. In Google Search Console:
+   - Resubmit sitemap.xml
+   - Request Indexing for `/` and `/stop-djvu-online-id-recovery.html`
 
-Optional if you want it updated too:
-- stop-djvu-video-recovery.html was not uploaded yet.
-  To share it later, click "Raw" (or the download-raw icon) on GitHub so you get the raw file.
+Notes:
+- All 778 extensions are rendered as static HTML inside stop-djvu-online-id-recovery.html
+  so Google can crawl and index every single extension without needing JavaScript.
+- Minor punctuation/spacing issues from the source text (such as double dots, missing leading dots
+  on .pdff/.promorad2/.craa/.jzeq/.foza, stray "or", and 4 duplicate entries) were cleaned cleanly.
